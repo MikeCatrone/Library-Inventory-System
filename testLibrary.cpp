@@ -1,4 +1,9 @@
 
+// Michael Catrone
+// PROG 2100
+// C++ Library Project
+
+
 #include <iostream>
 
 #include "Book.h"
